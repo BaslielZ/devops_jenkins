@@ -45,7 +45,7 @@ pipeline {
                 // verify compiles the code, runs tests, packages the application
                 // and executes the verification steps in the Maven lifecycle.
                 
-                bat 'cd example92_v2'
+                dir('example92_v2')
                 bat 'mvn -B clean verify'
             // Ends the steps block.
             }
